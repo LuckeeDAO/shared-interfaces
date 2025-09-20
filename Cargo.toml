@@ -1,0 +1,22 @@
+[package]
+name = "shared-interfaces"
+version = "0.1.0"
+edition = "2021"
+authors = ["Luckee DAO Team"]
+description = "Luckee DAO 共享接口定义"
+license = "MIT"
+repository = "https://github.com/luckee-dao/shared-interfaces"
+homepage = "https://luckee-dao.com"
+keywords = ["cosmwasm", "interfaces", "dao", "voting"]
+categories = ["cryptography", "finance"]
+
+[lib]
+crate-type = ["lib"]
+
+[dependencies]
+cosmwasm-std = "1.5"
+cosmwasm-schema = "1.5"
+cw-storage-plus = "1.1"
+serde = { version = "1.0", default-features = false, features = ["derive"] }
+schemars = "0.8"
+sha2 = "0.10"
